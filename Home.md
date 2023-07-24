@@ -1,3 +1,3 @@
 Welcome to the voyager wiki!
 
-- [Icon source files](/icon)
+- [Icon source files](../icon)
