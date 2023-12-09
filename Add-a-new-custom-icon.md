@@ -12,5 +12,5 @@ Adding a new custom icon is a lengthy and annoying process.
 > Background Layer -> Source Asset = "Image", for image choose [1x1 transparent PNG](https://en.wikipedia.org/wiki/File:1x1.png)
 
 7. Add another `activity-alias` to `AndroidManifest.xml`
-8. Add image to image assets. IMPORTANT: Append `_v2` to name!
+8. For iOS, add image to image assets. IMPORTANT: Append `_v2` to name!
 9. In `appIconSlice.tsx`, add icon name to `APP_ICONS`. Fix resulting typescript errors.
